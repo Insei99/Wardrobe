@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "name": "Image Prompt Studio",
+  "identifier": "image_prompt_studio",
+  "author": "Lumiverse Spindle Studio",
+  "github": "https://github.com/YOUR_USERNAME/lumiverse-prompt-studio",
+  "homepage": "https://github.com/YOUR_USERNAME/lumiverse-prompt-studio",
+  "description": "All-purpose, fully customizable image-generation prompt studio & wardrobe manager for Lumiverse. Supports Qwen 2.1 Turbo direct prose, Anima/Illustrious Danbooru tags, Hybrid mode, camera-aware anatomy & clothing pruning, 150+ dual-format outfits, modular slot mixer, side-LLM RP scene extractor, negative/tech presets, floating button, and optional Depth-2 RP attire sync.",
+  "permissions": [
+    "chats",
+    "characters",
+    "chat_mutation",
+    "generation",
+    "interceptor",
+    "world_books"
+  ],
+  "entry_backend": "dist/backend.js",
+  "entry_frontend": "dist/frontend.js",
+  "minimum_lumiverse_version": "0.1.0"
+}

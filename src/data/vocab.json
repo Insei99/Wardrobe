@@ -1,0 +1,142 @@
+{
+  "focuses": [
+    { "id": "full", "label": "Full body", "zones": ["headFace", "hair", "ears", "upperBody", "hips", "legs", "feet", "hands", "tail"], "qwen": "Full body shot, the entire figure visible from head to feet with nothing cut off.", "tags": "full body" },
+    { "id": "feet_full", "label": "Full body, feet in foreground", "zones": ["headFace", "hair", "ears", "upperBody", "hips", "legs", "feet", "hands", "tail"], "qwen": "Wide-angle full body shot with the feet very large in the foreground, the whole figure visible behind them.", "tags": "full body, feet, foreshortening" },
+    { "id": "feet_only", "label": "Feet and footwear", "zones": ["feet"], "qwen": "Close-up on the feet and ankles only. The feet and footwear fill the frame; the body above the ankles is outside the crop.", "tags": "feet, close-up" },
+    { "id": "toes", "label": "Toes and pedicure", "zones": ["feet"], "qwen": "Close-up on the toes and visible footwear, toenails facing the camera wherever they are uncovered.", "tags": "toes, close-up" },
+    { "id": "upper", "label": "Upper body", "zones": ["headFace", "hair", "ears", "upperBody", "hands"], "qwen": "Upper-body shot from the waist up, face and torso filling the frame, legs and feet outside the crop.", "tags": "upper body, cowboy shot" },
+    { "id": "chest", "label": "Chest and neckline", "zones": ["upperBody"], "qwen": "Close-up of the chest and neckline, the upper torso filling the frame, face and legs outside the crop.", "tags": "upper body, close-up" },
+    { "id": "waist", "label": "Waist and hips", "zones": ["upperBody", "hips"], "qwen": "Close-up from the lower ribs to the upper thighs, waist and hip silhouette filling the frame.", "tags": "midriff, hips, close-up" },
+    { "id": "hips_back", "label": "Rear and hips", "zones": ["hips", "legs", "tail"], "qwen": "Rear view of the hips and upper thighs, the lower body filling the frame, face and feet outside the crop.", "tags": "from behind, lower body" },
+    { "id": "legs", "label": "Waist-down and legs", "zones": ["hips", "legs", "feet"], "qwen": "Waist-down shot, hips, legs and feet filling the frame, head and chest outside the crop.", "tags": "lower body, legs" },
+    { "id": "thighs", "label": "Thighs only", "zones": ["legs"], "qwen": "Close-up of the thighs and knees only, head, chest and feet outside the crop.", "tags": "thighs, close-up" },
+    { "id": "portrait", "label": "Face and shoulders", "zones": ["headFace", "hair", "ears"], "qwen": "Portrait from the shoulders up, the face and hair in sharp focus, the body outside the crop.", "tags": "portrait, close-up, head and shoulders" },
+    { "id": "hands", "label": "Hands and nails", "zones": ["hands"], "qwen": "Close-up on the hands and fingertips, manicured nails filling the foreground.", "tags": "hands, close-up" },
+    { "id": "pov", "label": "First-person POV", "zones": ["headFace", "hair", "ears", "upperBody", "hips", "legs", "feet", "hands", "tail"], "qwen": "First-person camera view from slightly above, looking down at the subject.", "tags": "pov, from above" }
+  ],
+  "angles": [
+    { "id": "auto", "label": "Match focus", "qwen": "", "tags": "" },
+    { "id": "low", "label": "Low angle", "qwen": "Low angle from below the subject, looking slightly upward.", "tags": "from below, low angle" },
+    { "id": "verylow", "label": "Extreme worm's-eye", "qwen": "Extreme worm's-eye view from floor level looking steeply upward.", "tags": "from below, extreme low angle, worm's-eye view" },
+    { "id": "high", "label": "High angle", "qwen": "High angle from above the subject, looking slightly downward.", "tags": "from above, high angle" },
+    { "id": "overhead", "label": "Overhead / bird's-eye", "qwen": "Overhead bird's-eye view looking straight down.", "tags": "from above, overhead" },
+    { "id": "eye", "label": "Eye level", "qwen": "Straight-on eye-level camera.", "tags": "eye level, straight-on" },
+    { "id": "side", "label": "Side profile", "qwen": "Precise side profile view, camera perpendicular to the subject.", "tags": "from side, profile" },
+    { "id": "threequarter", "label": "Three-quarter", "qwen": "Three-quarter angle, the camera slightly to one side of the subject.", "tags": "three-quarter view" },
+    { "id": "rear", "label": "Rear view", "qwen": "Camera directly behind the subject.", "tags": "from behind" },
+    { "id": "dutch", "label": "Dutch tilt", "qwen": "Diagonal Dutch-tilt framing.", "tags": "dutch angle" },
+    { "id": "mirror", "label": "Mirror reflection", "qwen": "Shot through a mirror, showing the subject and reflection.", "tags": "mirror, reflection" }
+  ],
+  "lenses": [
+    { "id": "none", "label": "No lens text", "qwen": "", "tags": "" },
+    { "id": "wide", "label": "Wide-angle, strong perspective", "qwen": "Wide-angle lens with strong perspective and exaggerated foreshortening.", "tags": "wide angle, foreshortening" },
+    { "id": "fisheye", "label": "Fisheye", "qwen": "Fisheye lens with visibly curved edges.", "tags": "fisheye" },
+    { "id": "portrait", "label": "85 mm portrait", "qwen": "85 mm portrait lens with shallow depth of field and a soft background blur.", "tags": "depth of field, bokeh" },
+    { "id": "macro", "label": "Macro detail", "qwen": "Macro lens focused on fine material and surface detail.", "tags": "macro, detailed texture" },
+    { "id": "flash", "label": "Direct flash", "qwen": "Direct on-camera flash, crisp highlights and a dark falloff.", "tags": "flash photography" }
+  ],
+  "compositions": [
+    { "id": "center", "label": "Centred", "qwen": "Centred composition with a clear silhouette.", "tags": "centered composition" },
+    { "id": "thirds", "label": "Rule of thirds", "qwen": "Subject placed off-centre on the rule of thirds.", "tags": "rule of thirds" },
+    { "id": "symmetric", "label": "Symmetrical", "qwen": "Symmetrical balanced framing.", "tags": "symmetrical composition" },
+    { "id": "diagonal", "label": "Diagonal", "qwen": "Strong diagonal arrangement across the frame.", "tags": "diagonal composition" },
+    { "id": "tight", "label": "Tight crop", "qwen": "Tight framing with very little background space.", "tags": "tight framing" },
+    { "id": "wide", "label": "Wide establishing", "qwen": "Wide framing with generous background space.", "tags": "wide shot" }
+  ],
+  "poses": [
+    { "id": "stand", "label": "Standing, relaxed", "qwen": "Standing with arms relaxed at her sides, weight on one leg.", "tags": "standing" },
+    { "id": "stand_hands", "label": "Standing, hands behind back", "qwen": "Standing with both hands clasped behind her back.", "tags": "standing, hands behind back" },
+    { "id": "sit", "label": "Sitting, legs crossed", "qwen": "Sitting with one leg crossed over the other.", "tags": "sitting, crossed legs" },
+    { "id": "sit_floor", "label": "Sitting on the floor", "qwen": "Sitting on the floor with knees bent and feet flat.", "tags": "sitting on floor" },
+    { "id": "kneel", "label": "Kneeling", "qwen": "Kneeling with the back upright and hands resting on the thighs.", "tags": "kneeling" },
+    { "id": "crouch", "label": "Crouching", "qwen": "Crouching with the weight on the balls of the feet.", "tags": "crouching" },
+    { "id": "lie_back", "label": "Lying on her back", "qwen": "Lying on her back with arms relaxed at her sides.", "tags": "lying, on back" },
+    { "id": "lie_side", "label": "Lying on her side", "qwen": "Lying on her side, head propped on one hand.", "tags": "lying, on side" },
+    { "id": "lie_front", "label": "Lying face down", "qwen": "Lying face down with her chin propped on her hands.", "tags": "lying, on stomach" },
+    { "id": "walk", "label": "Walking", "qwen": "Walking forward mid-step.", "tags": "walking, motion" },
+    { "id": "run", "label": "Running", "qwen": "Running mid-stride with arms swinging.", "tags": "running, motion" },
+    { "id": "lean_wall", "label": "Leaning on a wall", "qwen": "Leaning against a wall with one shoulder.", "tags": "leaning against wall" },
+    { "id": "reach", "label": "Reaching upward", "qwen": "Reaching upward with one arm, rising onto the toes.", "tags": "reaching up, tiptoes" },
+    { "id": "stretch", "label": "Stretching", "qwen": "Stretching with both arms raised above the head.", "tags": "stretching, arms up" },
+    { "id": "feet_up", "label": "Feet raised toward camera", "qwen": "Both feet raised toward the camera, soles and toes presented to the lens.", "tags": "feet up, soles" },
+    { "id": "cross_ankle", "label": "Ankles crossed", "qwen": "Standing with her ankles crossed.", "tags": "crossed ankles" },
+    { "id": "mirror_selfie", "label": "Mirror selfie", "qwen": "Holding a phone up for a mirror selfie.", "tags": "mirror selfie, holding phone" }
+  ],
+  "duoPoses": [
+    { "id": "solo", "label": "Solo", "qwen": "", "tags": "solo" },
+    { "id": "hug", "label": "Side hug", "qwen": "The two subjects standing side by side, one arm around the other's shoulders.", "tags": "2girls, hug" },
+    { "id": "handhold", "label": "Holding hands", "qwen": "The two subjects holding hands between them.", "tags": "2girls, holding hands" },
+    { "id": "backtoback", "label": "Back to back", "qwen": "The two subjects standing back to back.", "tags": "2girls, back-to-back" },
+    { "id": "seated", "label": "Seated together", "qwen": "The two subjects seated beside each other.", "tags": "2girls, sitting" },
+    { "id": "lineup", "label": "Group lineup", "qwen": "The subjects standing in a row with even spacing.", "tags": "multiple girls, group" }
+  ],
+  "expressions": [
+    { "id": "neutral", "label": "Neutral", "qwen": "Neutral, calm expression.", "tags": "neutral expression" },
+    { "id": "shy", "label": "Shy", "qwen": "Shy expression, eyes averted and cheeks flushed.", "tags": "shy, blush, averted eyes" },
+    { "id": "smile", "label": "Soft smile", "qwen": "Soft closed-mouth smile.", "tags": "soft smile" },
+    { "id": "grin", "label": "Wide grin", "qwen": "Wide open grin.", "tags": "grin, open mouth" },
+    { "id": "surprised", "label": "Surprised", "qwen": "Surprised expression with raised brows and wide eyes.", "tags": "surprised, wide eyes" },
+    { "id": "sad", "label": "Sad", "qwen": "Sad expression with lowered brows.", "tags": "sad, furrowed brows" },
+    { "id": "angry", "label": "Annoyed", "qwen": "Annoyed expression with a slight frown.", "tags": "annoyed, frown" },
+    { "id": "smug", "label": "Smug", "qwen": "Smug half-smile, one eyebrow slightly raised.", "tags": "smug, smirk" },
+    { "id": "sleepy", "label": "Sleepy", "qwen": "Sleepy, half-lidded eyes.", "tags": "sleepy, half-closed eyes" },
+    { "id": "determined", "label": "Determined", "qwen": "Determined expression with a steady gaze.", "tags": "determined, serious" }
+  ],
+  "backgrounds": [
+    { "id": "bedroom", "label": "Bedroom", "qwen": "A cosy bedroom with soft bedding and warm lamp light.", "tags": "indoors, bedroom" },
+    { "id": "pink_room", "label": "Pink vanity room", "qwen": "A pink and black bedroom with a lit vanity mirror and fairy lights.", "tags": "bedroom, vanity, fairy lights" },
+    { "id": "tatami", "label": "Tatami room", "qwen": "A traditional Japanese room with tatami mats, shoji screens and paper lanterns.", "tags": "japanese room, tatami, shoji" },
+    { "id": "bathroom", "label": "Bathroom", "qwen": "A tiled bathroom with steam and condensation on the glass.", "tags": "bathroom, steam" },
+    { "id": "street", "label": "Neon street at night", "qwen": "A rain-slicked neon-lit city street at night.", "tags": "city street, night, neon" },
+    { "id": "hotel", "label": "Hotel suite", "qwen": "A dim hotel suite with a floor-to-ceiling city view.", "tags": "hotel room, night, window" },
+    { "id": "castle", "label": "Castle hall", "qwen": "A stone castle hall lit by candles and torches.", "tags": "castle interior, candlelight" },
+    { "id": "studio", "label": "Gym studio", "qwen": "A bright studio with wall mirrors and a wooden floor.", "tags": "studio, mirrors, wooden floor" },
+    { "id": "pool", "label": "Poolside", "qwen": "A sunlit pool deck with turquoise water reflections.", "tags": "poolside, sunlight" },
+    { "id": "forest", "label": "Forest path", "qwen": "A narrow forest path with tall trees and ferns.", "tags": "forest, trees" },
+    { "id": "cafe", "label": "Café", "qwen": "A small café with wooden tables and a wide window.", "tags": "cafe, indoors" },
+    { "id": "rooftop", "label": "Rooftop", "qwen": "A rooftop terrace above distant city lights.", "tags": "rooftop, cityscape" },
+    { "id": "none", "label": "Plain background", "qwen": "A plain, softly lit background.", "tags": "simple background" }
+  ],
+  "lighting": [
+    { "id": "auto", "label": "Match scene", "qwen": "", "tags": "" },
+    { "id": "warm", "label": "Warm lamp", "qwen": "Warm amber lamp lighting with soft shadows.", "tags": "warm lighting" },
+    { "id": "cool", "label": "Cool daylight", "qwen": "Cool, even daylight.", "tags": "daylight" },
+    { "id": "neon", "label": "Neon rim light", "qwen": "Pink and cyan neon rim light.", "tags": "neon lighting, rim light" },
+    { "id": "flash", "label": "Direct flash", "qwen": "Direct flash with crisp highlights.", "tags": "flash lighting" },
+    { "id": "golden", "label": "Golden hour backlight", "qwen": "Golden-hour backlight with glowing edges.", "tags": "backlighting, golden hour" },
+    { "id": "moody", "label": "Low-key chiaroscuro", "qwen": "Low-key lighting with deep shadows and a focused highlight.", "tags": "low-key lighting, chiaroscuro" }
+  ],
+  "weather": [
+    { "id": "none", "label": "None", "qwen": "", "tags": "" },
+    { "id": "rain", "label": "Rain", "qwen": "Rain falling through the frame, wet surfaces reflecting light.", "tags": "rain, wet" },
+    { "id": "fog", "label": "Fog", "qwen": "Light fog softening the background.", "tags": "fog, mist" },
+    { "id": "snow", "label": "Snow", "qwen": "Snowflakes drifting through the air.", "tags": "snow" },
+    { "id": "wind", "label": "Wind", "qwen": "Wind pushing hair and fabric to one side.", "tags": "wind" },
+    { "id": "petals", "label": "Falling petals", "qwen": "Flower petals drifting through the foreground.", "tags": "falling petals" }
+  ],
+  "styles": [
+    { "id": "anime", "label": "Anime illustration", "prose": "Clean digital anime illustration with crisp linework and layered shading.", "tags": "anime style, digital art" },
+    { "id": "softanime", "label": "Soft anime", "prose": "Soft anime illustration with pastel shadows and gentle gradients.", "tags": "anime coloring, pastel" },
+    { "id": "painterly", "label": "Painterly", "prose": "Painterly digital illustration with visible brush texture.", "tags": "painting, brushwork" },
+    { "id": "manga", "label": "Manga ink", "prose": "Monochrome manga illustration with expressive ink lines and screentone shading.", "tags": "monochrome, manga, screentone" },
+    { "id": "watercolor", "label": "Watercolour", "prose": "Watercolour illustration with soft washes on textured paper.", "tags": "watercolor, traditional media" },
+    { "id": "concept", "label": "Concept art", "prose": "Atmospheric fantasy concept illustration with detailed costume construction.", "tags": "concept art, fantasy" },
+    { "id": "photo", "label": "Photographic", "prose": "Photographic rendering with natural light and realistic materials.", "tags": "photorealistic" },
+    { "id": "pixel", "label": "Pixel art", "prose": "Pixel art with a limited palette and crisp pixel edges.", "tags": "pixel art" }
+  ],
+  "palettes": ["black", "white", "cream", "grey", "navy", "blue", "cyan", "pink", "red", "burgundy", "purple", "lavender", "green", "olive", "gold", "brown"],
+  "modifiers": [
+    { "id": "m_yanked", "label": "Top pulled up", "slot": "top", "prose": "The top is pulled up, gathered under the chest.", "tags": "clothes lift, pulled up shirt" },
+    { "id": "m_slipped", "label": "Straps slipped", "slot": "top", "prose": "One strap has slipped down off the shoulder.", "tags": "strap slip, off shoulder" },
+    { "id": "m_unzipped", "label": "Unzipped", "slot": "outerwear", "prose": "The front is unzipped and hanging open.", "tags": "unzipped, open clothes" },
+    { "id": "m_hiked", "label": "Skirt hiked", "slot": "bottom", "prose": "The skirt is hiked up at one side.", "tags": "skirt lift" },
+    { "id": "m_dangling", "label": "Shoe dangling", "slot": "footwear", "prose": "One shoe is half off, dangling from the toes.", "tags": "shoe dangle, half off" },
+    { "id": "m_wet", "label": "Wet clothes", "slot": "any", "prose": "The fabric is soaked and clings to the body, with water droplets on the skin.", "tags": "wet clothes, wet" },
+    { "id": "m_ripped", "label": "Ripped hosiery", "slot": "legwear", "prose": "The hosiery is torn with a visible run.", "tags": "torn pantyhose, ripped" },
+    { "id": "m_smudged", "label": "Smudged makeup", "slot": "makeup", "prose": "The eyeliner is slightly smudged.", "tags": "smudged eyeliner" },
+    { "id": "m_sweat", "label": "Light sweat", "slot": "any", "prose": "A light sheen of sweat on the skin.", "tags": "sweat, glistening skin" },
+    { "id": "m_loose", "label": "Loose hair", "slot": "hair", "prose": "Strands of hair have come loose and fall across the face.", "tags": "messy hair, loose strands" },
+    { "id": "m_wind", "label": "Windblown", "slot": "any", "prose": "Hair and loose fabric are blown to one side by the wind.", "tags": "wind, flowing hair" },
+    { "id": "m_sitting", "label": "Fabric creased", "slot": "any", "prose": "The fabric is creased where it folds at the waist and hips.", "tags": "creased fabric, folds" }
+  ]
+}

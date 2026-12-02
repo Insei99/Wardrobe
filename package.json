@@ -1,0 +1,11 @@
+{
+  "name": "lumiverse-prompt-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "All-purpose Image Prompt Studio & Wardrobe Engine for Lumiverse Spindle",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node test/run.mjs && node test/run-backend.mjs"
+  }
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "fox_adult",
+    "name": "Sora — fox-eared adult",
+    "subjectTag": "1girl",
+    "age": "adult",
+    "styleRule": {
+      "prose": "High quality internet illustration. Stylised, exaggerated adult proportions.",
+      "tags": "digital illustration, stylised proportions"
+    },
+    "alwaysProse": "Pale, smooth skin.",
+    "alwaysTags": "pale skin",
+    "zones": {
+      "headFace": {
+        "prose": "Deep pink blush across the cheeks, deep red eyes with no shine, thin black eyebrows, neutral expression.",
+        "tags": "red eyes, blush, thin eyebrows, neutral expression"
+      },
+      "hair": {
+        "prose": "Very long, slightly wavy, full snow-white hair with soft bangs framing her face.",
+        "tags": "white hair, very long hair, wavy hair, bangs"
+      },
+      "ears": {
+        "prose": "Snow-white fox ears on top of her head.",
+        "tags": "fox ears, animal ears"
+      },
+      "upperBody": {
+        "prose": "Full chest, soft shoulders, narrow waist with a flat stomach.",
+        "tags": "full chest, narrow waist, flat stomach"
+      },
+      "hips": {
+        "prose": "Wide hips and soft rounded thighs.",
+        "tags": "wide hips, thick thighs"
+      },
+      "legs": {
+        "prose": "Soft, thick thighs and calves with no thigh gap.",
+        "tags": "thick thighs, no thigh gap"
+      },
+      "hands": {
+        "prose": "Small, delicate hands.",
+        "tags": "small hands, delicate fingers"
+      },
+      "feet": {
+        "prose": "Small, delicate feet with soft arches.",
+        "tags": "small feet, soft arches"
+      },
+      "tail": {
+        "prose": "A large, fluffy snow-white fox tail.",
+        "tags": "fox tail, fluffy tail"
+      }
+    },
+    "makeup": "Soft smoky eyeshadow, sharp black liner, glossy pink lips, pink blush.",
+    "makeupTags": "eyeshadow, eyeliner, glossy lips, blush",
+    "manicure": "Long coffin nails, glossy pink with black French tips.",
+    "manicureTags": "long nails, coffin nails, french tips",
+    "pedicure": "Glossy pink pedicure.",
+    "pedicureTags": "painted toenails",
+    "accessories": "Black ribbon choker with a small silver pendant, star earrings, silver rings.",
+    "accessoriesTags": "ribbon choker, pendant, earrings, silver rings"
+  },
+  {
+    "id": "blank",
+    "name": "Custom character",
+    "subjectTag": "1girl",
+    "age": "adult",
+    "styleRule": { "prose": "High quality illustration.", "tags": "illustration" },
+    "alwaysProse": "",
+    "alwaysTags": "",
+    "zones": {
+      "headFace": { "prose": "", "tags": "" },
+      "hair": { "prose": "", "tags": "" },
+      "ears": { "prose": "", "tags": "" },
+      "upperBody": { "prose": "", "tags": "" },
+      "hips": { "prose": "", "tags": "" },
+      "legs": { "prose": "", "tags": "" },
+      "hands": { "prose": "", "tags": "" },
+      "feet": { "prose": "", "tags": "" },
+      "tail": { "prose": "", "tags": "" }
+    },
+    "makeup": "",
+    "makeupTags": "",
+    "manicure": "",
+    "manicureTags": "",
+    "pedicure": "",
+    "pedicureTags": "",
+    "accessories": "",
+    "accessoriesTags": ""
+  }
+]
